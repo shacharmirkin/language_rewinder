@@ -41,7 +41,7 @@ distro==1.9.0
     # via google-genai
 fastapi==0.136.1
     # via gradio
-filelock==4.2.8
+filelock==4.3.0
     # via
     #   --override (workspace)
     #   huggingface-hub
